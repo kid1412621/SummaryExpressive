@@ -13,15 +13,15 @@ plugins {
 
 android {
     namespace = "me.nanova.summaryexpressive"
-    compileSdk = 37
+    compileSdk { version = release(37) { minorApiLevel = 2 } }
     buildToolsVersion = "37.0.0"
 
     defaultConfig {
         applicationId = "me.nanova.summaryexpressive"
         minSdk = 33
         targetSdk = 37
-        versionCode = 51
-        versionName = "2.0.0"
+        versionCode = 52
+        versionName = "2.0.1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
